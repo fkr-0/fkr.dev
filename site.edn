@@ -1,0 +1,14 @@
+{:featured-project "sample-lab"
+ :featured-art "Sea 1"
+ :featured-caption "Sampling, synthesis and live performance"
+ :writing
+ [{:id "dostojewski", :emphasis "freien Dostojewski",
+   :title "Die Verteidiger des freien Dostojewski",
+   :cover "/assets/writing/dostojewski.webp",
+   :pdf "/assets/writing/dostojewski-1.0.pdf",
+   :alt "Dostojewski blickt auf einen verschlossenen Brief.",
+   :meta "Impulsessay · 27. Dezember 2026",
+   :details "PDF · 30 Seiten · 2,5 MB"}
+  {:id "bewusstsein", :emphasis "Selbstzuschreibung",
+   :title "Bewusstsein als semantische Selbstzuschreibung",
+   :meta "Philosophischer Essay · Arbeitsfassung"}]}

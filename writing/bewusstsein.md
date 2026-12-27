@@ -1,0 +1,1 @@
+»Ich habe Schmerzen.« Was muss jemand können, um mit diesem Satz sich selbst zu meinen? Was davon können wir ihm anmerken? Und wenn wir uns darüber einig wären, wem wir Bewusstsein zuschreiben, wüssten wir dann schon, wem wir was schulden?

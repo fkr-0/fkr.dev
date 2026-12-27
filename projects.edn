@@ -1,0 +1,999 @@
+[{:description
+  "A modular automation monorepo that connects Telegram tooling, WordPress publishing, and Bluesky, Mastodon, and X integrations around one event-driven runtime.",
+  :features
+  ["Event-driven plugin runtime"
+   "Telegram operator tooling"
+   "Multi-network publishing adapters"],
+  :category :service,
+  :tags #{:code-tooling :publishing :systems-automation :automation},
+  :slug "call-baxter",
+  :article-post-ids [],
+  :name "call-baxter",
+  :last-changed "2026-09-09T12:26:06Z",
+  :release
+  {:version "0.8.0", :tag "v0.8.0", :released-at "2026-09-04"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Event-driven publishing runtime for Telegram, WordPress, and social-network workflows.",
+  :status :active,
+  :id "call-baxter",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/call-baxter",
+   :loc nil,
+   :last-commit
+   {:hash "b0d927428dacd7faaae3b8f31c3a1a92f42468f9",
+    :date "2026-09-09T12:26:06Z"}},
+  :stack ["Clojure" "Telegram" "WordPress" "ActivityPub/social APIs"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "Docs",
+    :url "https://fkr-0.github.io/call-baxter/"}
+   {:kind :release,
+    :label "v0.8.0 release",
+    :url "https://github.com/fkr-0/call-baxter/releases/tag/v0.8.0"}]}
+ {:description
+  "An open-data PWA combining destination discovery, walking routes, terrain-aware map experiences, an audio-guide foundation, and structured knowledge about Bergpark Wilhelmshöhe.",
+  :features
+  ["Offline-capable visitor companion"
+   "Multi-hop walking routes and terrain context"
+   "Bilingual destination and knowledge discovery"],
+  :category :app,
+  :tags #{:open-data :open-knowledge-creative :bilingual :pwa :web},
+  :slug "bergpark",
+  :article-post-ids [],
+  :name "Bergpark",
+  :last-changed "2026-09-15T12:02:34+02:00",
+  :release
+  {:version "0.1.0-alpha.2",
+   :tag "v0.1.0-alpha.2",
+   :released-at "2026-08-27"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Nature-first bilingual visitor companion and knowledge graph for Bergpark Wilhelmshöhe.",
+  :status :active,
+  :id "bergpark",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/bergpark",
+   :loc 2297500,
+   :last-commit
+   {:hash "952fe28b7e58195c1b3835c9a534f0b9d07bbed2",
+    :date "2026-09-15T12:02:34+02:00"}},
+  :stack ["TypeScript" "MapLibre" "PWA" "OpenStreetMap/open data"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "bergpark.fkr.dev",
+    :url "https://bergpark.fkr.dev"}]}
+ {:description
+  "A keyboard-driven terminal interface for finding, filtering, inspecting, and reusing shell commands while retaining the directory context in which they were executed.",
+  :features
+  ["Directory-aware history search"
+   "Keyboard-first filtering and command reuse"
+   "Terminal-native workflow"],
+  :category :tooling,
+  :tags #{:tui :code-tooling :interfaces-desktop :rust :shell},
+  :slug "cmdscope",
+  :article-post-ids [],
+  :name "cmdscope",
+  :last-changed "2026-12-11T16:10:04+01:00",
+  :release
+  {:version "0.3.0", :tag "v0.3.0", :released-at "2026-08-31"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Rust TUI for searching and operating shell history with working-directory context.",
+  :status :active,
+  :id "cmdscope",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/cmdscope",
+   :loc 20965,
+   :last-commit
+   {:hash "c6c2b2234ec55427eac66785a8ea67c77da5446b",
+    :date "2026-12-11T16:10:04+01:00"}},
+  :stack ["Rust" "TUI" "Shell history"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "cmdscope.fkr.dev",
+    :url "https://cmdscope.fkr.dev/"}
+   {:kind :release,
+    :label "v0.3.0 release",
+    :url "https://github.com/fkr-0/cmdscope/releases/tag/v0.3.0"}]}
+ {:description
+  "A Janet-focused interactive development stack that brings SLY-style editor workflows to Emacs through a native Janet server and editor integration.",
+  :features
+  ["Interactive Janet development from Emacs"
+   "SLY/SLYNK-inspired protocol and workflow"
+   "Editor-side inspection and evaluation tooling"],
+  :category :tooling,
+  :tags #{:code-tooling :janet :languages :emacs :emacs-languages},
+  :slug "slynet",
+  :article-post-ids [],
+  :name "SLYNET",
+  :last-changed "2026-08-27T19:15:33+02:00",
+  :release
+  {:version "1.1.0", :tag "v1.1.0", :released-at "2026-09-01"},
+  :type :code,
+  :summary
+  "Janet-native SLY/SLYNK-style interactive development environment for Emacs.",
+  :status :active,
+  :id "slynet",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/slynet",
+   :loc 93014,
+   :last-commit
+   {:hash "9c36a016884e46b11bfa1a1cdaad3317d69854bf",
+    :date "2026-08-27T19:15:33+02:00"}},
+  :stack ["Janet" "Emacs Lisp" "Emacs"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v1.1.0 release",
+    :url "https://github.com/fkr-0/slynet/releases/tag/v1.1.0"}]}
+ {:description
+  "An interactive history-rewriting tool that treats worktrees, tags, commit metadata, recovery points, and explicit operator review as first-class constraints instead of incidental Git state.",
+  :features
+  ["Plan-and-preview history rewrites"
+   "Worktree and tag preservation"
+   "Recovery-oriented safeguards"],
+  :category :tooling,
+  :tags #{:textual :code-tooling :git :python :interfaces-desktop},
+  :slug "git-reshape",
+  :article-post-ids [],
+  :name "git-reshape",
+  :last-changed "2026-08-29T16:52:48Z",
+  :release
+  {:version "0.6.0", :tag "v0.6.0", :released-at "2026-09-04"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Safety-oriented Textual TUI for rewriting Git history without losing recoverability.",
+  :status :active,
+  :id "git-reshape",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/git-reshape",
+   :loc nil,
+   :last-commit
+   {:hash "1c8e361408250856c67ae63891d36370ca0f6948",
+    :date "2026-08-29T16:52:48Z"}},
+  :stack ["Python" "Textual" "Git"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v0.6.0 release",
+    :url "https://github.com/fkr-0/git-reshape/releases/tag/v0.6.0"}]}
+ {:description
+  "A multimedia data project for exploring podcast/history metadata while testing storage, indexing, and browsing approaches against a real content corpus.",
+  :features
+  ["History-media metadata exploration"
+   "Database experimentation"
+   "Browsable content corpus"],
+  :category :app,
+  :tags #{:history :open-knowledge-creative :multimedia :audio :data},
+  :slug "historycasts",
+  :article-post-ids [],
+  :name "historycasts",
+  :last-changed "2026-09-04T10:55:14Z",
+  :release
+  {:version "0.3.6", :tag "v0.3.6", :released-at "2026-05-10"},
+  :type :code,
+  :summary
+  "History-podcast metadata explorer and database experimentation workbench.",
+  :status :active,
+  :id "historycasts",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/historycasts",
+   :loc nil,
+   :last-commit
+   {:hash "2b3d570e51734a680a10eaad4ac2d4e33c811ec2",
+    :date "2026-09-04T10:55:14Z"}},
+  :stack ["C++" "Podcast metadata" "Data tooling"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "historycasts",
+    :url "https://fkr-0.github.io/historycasts/"}
+   {:kind :release,
+    :label "v0.3.6 release",
+    :url "https://github.com/fkr-0/historycasts/releases/tag/v0.3.6"}]}
+ {:description
+  "A modular desktop-control environment built around Iced, Tokio, DBus/StatusNotifier integration, configurable menus, a panel, global hotkeys, and small plugin crates.",
+  :features
+  ["Panel and configurable desktop menus"
+   "Global hotkey and window-manager integration"
+   "Plugin-oriented desktop services"],
+  :category :app,
+  :tags #{:iced :desktop :interfaces-desktop :rust :linux},
+  :slug "deskhalloumi",
+  :article-post-ids [],
+  :name "DeskHalloumi",
+  :last-changed "2026-08-02T00:38:08Z",
+  :release
+  {:version "0.4.0", :tag "v0.4.0", :released-at "2026-08-02"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Rust desktop-control workspace for panels, menus, hotkeys, and Linux desktop integration.",
+  :status :active,
+  :id "deskhalloumi",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/deskhalloumi",
+   :loc nil,
+   :last-commit
+   {:hash "6751ad157b47b6af255b42d7e11361119eb1e69b",
+    :date "2026-08-02T00:38:08Z"}},
+  :stack ["Rust" "Iced" "Tokio" "DBus/i3/X11"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v0.4.0 release",
+    :url "https://github.com/fkr-0/deskhalloumi/releases/tag/v0.4.0"}]}
+ {:description
+  "Infrastructure tooling for assembling Raspberry Pi operating-system images, common container/runtime payloads, device-specific personalization, and guarded multi-target flash workflows.",
+  :features
+  ["Reproducible image assembly"
+   "Shared base-image and target personalization workflow"
+   "Guarded multi-device flashing"],
+  :category :infrastructure,
+  :tags
+  #{:raspberry-pi :images :containers :systems-automation :automation},
+  :slug "flashberry",
+  :article-post-ids [],
+  :name "flashberry",
+  :last-changed "2026-09-05T11:33:58+02:00",
+  :release
+  {:version "0.0.2", :tag "v0.0.2", :released-at "2026-07-18"},
+  :type :code,
+  :summary
+  "Raspberry Pi image factory for reproducible base images and target personalization.",
+  :status :active,
+  :id "flashberry",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/flashberry",
+   :loc 38802,
+   :last-commit
+   {:hash "c8b285731dfbf55f6c32ada9104a3c64871bc85e",
+    :date "2026-09-05T11:33:58+02:00"}},
+  :stack ["Python" "Bash" "Docker" "Raspberry Pi/Linux"],
+  :released? true,
+  :links []}
+ {:description
+  "A cross-platform audio-library client centered on folders and durable catalog metadata, with local HTTP serving, Android/Linux clients, pCloud-backed storage, and resilient cached catalog behavior.",
+  :features
+  ["Folder-first cloud audio library"
+   "Offline/cached catalog behavior"
+   "Android and Linux integration"],
+  :category :app,
+  :tags #{:cloud :android :interfaces-desktop :audio :linux},
+  :slug "properpcloud",
+  :article-post-ids [],
+  :name "ProperPCloud",
+  :last-changed "2026-12-22T16:23:07+01:00",
+  :release
+  {:version "0.1.10", :tag "v0.1.10", :released-at "2026-08-05"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Folder-first Android and Linux cloud-audio client with native pCloud integration.",
+  :status :active,
+  :id "properpcloud",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/properpcloud",
+   :loc 82363,
+   :last-commit
+   {:hash "4affc9c3a4048a6ff0df67ac076ed4033151ef70",
+    :date "2026-12-22T16:23:07+01:00"}},
+  :stack ["Java" "Android" "Linux" "pCloud/rclone"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "properpcloud.fkr.dev",
+    :url "https://properpcloud.fkr.dev/"}
+   {:kind :release,
+    :label "v0.1.10 release",
+    :url "https://github.com/fkr-0/properpcloud/releases/tag/v0.1.10"}
+   {:kind :prerelease,
+    :label "Current RC tag v0.2.0-rc.4",
+    :url "https://github.com/fkr-0/properpcloud/tree/v0.2.0-rc.4"}]}
+ {:description
+  "A small collaboration library that packages PeerJS lobby/session behavior and Signal-like demo mailbox primitives behind typed browser-facing APIs.",
+  :features
+  ["Typed peer lobby primitives"
+   "Browser collaboration sessions"
+   "Reusable message/mailbox abstractions"],
+  :category :library,
+  :tags
+  #{:peerjs :collaboration :typescript :collaboration-networking :web},
+  :slug "peerjslib",
+  :article-post-ids [],
+  :name "peerjslib",
+  :last-changed "2026-10-02T13:08:44+02:00",
+  :release
+  {:version "0.3.2", :tag "v0.3.2", :released-at "2026-08-27"},
+  :type :code,
+  :summary
+  "Typed PeerJS lobby and message primitives for browser collaboration.",
+  :status :active,
+  :id "peerjslib",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/peerjslib",
+   :loc 10642,
+   :last-commit
+   {:hash "172e177c818eff4d137ac946de65d6721a6f66e4",
+    :date "2026-10-02T13:08:44+02:00"}},
+  :stack ["TypeScript" "PeerJS" "WebRTC"],
+  :released? true,
+  :links []}
+ {:description
+  "A browser-first proof of concept based on the SignalCD system described in the USENIX Security 2026 end-to-end encrypted collaborative-documents work, implemented independently for experimentation and extension.",
+  :features
+  ["End-to-end encrypted collaboration experiment"
+   "Browser-first independent implementation"
+   "Research-oriented protocol exploration"],
+  :category :app,
+  :tags
+  #{:collaboration :e2ee :collaboration-networking :research :web},
+  :slug "signalcd-modern-poc",
+  :article-post-ids [],
+  :name "SignalCD modern PoC",
+  :last-changed "2026-11-06T12:49:42+01:00",
+  :release
+  {:version "0.0.2", :tag "v0.0.2", :released-at "2026-08-20"},
+  :type :code,
+  :summary
+  "Independent modern implementation experiment for SignalCD collaborative documents.",
+  :status :experimental,
+  :id "signalcd-modern-poc",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/signalcd-modern-poc",
+   :loc 57731,
+   :last-commit
+   {:hash "e5a47bdbe8c1401a0c9a8eab5d8bd4d71fcc5e0d",
+    :date "2026-11-06T12:49:42+01:00"}},
+  :stack
+  ["TypeScript" "Browser cryptography" "Collaborative documents"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "signalcd-poc.fkr.dev",
+    :url "https://signalcd-poc.fkr.dev"}]}
+ {:description
+  "A guarded Tails image writer that makes source/target identity explicit, supports GUI and automation workflows, and permits intentional internal-disk targets only when they are not the running or source system.",
+  :features
+  ["Explicit source/target safety checks"
+   "GUI and automation CLI"
+   "Install and upgrade workflows"],
+  :category :tooling,
+  :tags #{:code-tooling :images :systems-automation :usb :linux},
+  :slug "tails-cloner",
+  :article-post-ids [],
+  :name "tails-cloner",
+  :last-changed "2026-11-21T20:19:49+01:00",
+  :release
+  {:version "0.5.4", :tag "v0.5.4", :released-at "2026-09-02"},
+  :type :code,
+  :summary
+  "Linux GUI and automation CLI for safely installing or upgrading Tails images.",
+  :status :active,
+  :id "tails-cloner",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/tails-cloner-clone",
+   :loc 34666,
+   :last-commit
+   {:hash "d393a0947b67ea59ad423431f46e233f79650ab1",
+    :date "2026-11-21T20:19:49+01:00"}},
+  :stack ["Python" "Linux" "Block-device tooling"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v0.5.4 release",
+    :url
+    "https://github.com/fkr-0/tails-cloner-clone/releases/tag/v0.5.4"}]}
+ {:description
+  "A maintained Rust/Emacs Lisp fork that routes i3-style focus, move, resize, layout, split, and kill commands through Emacs first and falls back to i3 when Emacs cannot handle them.",
+  :features
+  ["Seamless Emacs-to-i3 focus fallback"
+   "Bounded IPC with diagnostics"
+   "Configurable aliases, sockets, and shell completions"],
+  :category :tooling,
+  :tags #{:i3 :interfaces-desktop :rust :emacs :emacs-languages},
+  :slug "emacs-i3",
+  :article-post-ids [],
+  :name "emacs-i3",
+  :last-changed "2026-08-27T06:17:22+02:00",
+  :release {:version "0.3.0", :tag "0.3.0", :released-at "2026-08-27"},
+  :type :code,
+  :summary
+  "Unified Emacs/i3 navigation that treats editor windows and desktop containers as one hierarchy.",
+  :status :active,
+  :id "emacs-i3",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/emacs-i3",
+   :loc 3028,
+   :last-commit
+   {:hash "77f6e2945916b09e8b70a1f741012612fa48db9b",
+    :date "2026-08-27T06:17:22+02:00"}},
+  :stack ["Rust" "Emacs Lisp" "i3 IPC"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "0.3.0 release",
+    :url "https://github.com/fkr-0/emacs-i3/releases/tag/0.3.0"}]}
+ {:description
+  "A WebAudio workstation with a visual patch bay, modular instruments/effects, ORCA sequencing, field recording, project snapshots, and operation-level peer collaboration over PeerJS/Peernet.",
+  :features
+  ["Modular audio graph and visual patching"
+   "Typed real-time collaborative operations"
+   "Sequencers, samplers, effects, recording, and snapshots"],
+  :category :app,
+  :tags #{:peerjs :music :collaboration-networking :audio :web},
+  :slug "v11-peer-daw",
+  :article-post-ids [],
+  :name "V11 Peer DAW",
+  :last-changed "2026-09-16T00:01:14Z",
+  :release
+  {:version "1.5.0", :tag "v1.5.0", :released-at "2026-07-19"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Modular peer-to-peer browser DAW with real-time collaborative sessions.",
+  :status :active,
+  :id "v11-peer-daw",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/v11-peer-daw",
+   :loc nil,
+   :last-commit
+   {:hash "c6b3d94970cb940e8b6c8d06bb3efbc220ec57b7",
+    :date "2026-09-16T00:01:14Z"}},
+  :stack ["JavaScript" "WebAudio" "PeerJS" "Vite"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v1.5.0 release",
+    :url "https://github.com/fkr-0/v11-peer-daw/releases/tag/v1.5.0"}]}
+ {:description
+  "A React/TypeScript learning environment built around model → predict → act → inspect → explain → retrieve → transfer, with deterministic scenarios and executable checks for assessed Git workflows. It now lives inside the shared Artifact Lab repository, so the old standalone 1.1.0 evidence is not represented as a parent-repository release tag here.",
+  :features
+  ["State-model-first Git curriculum"
+   "Deterministic repository scenarios and goals"
+   "Executable reference-path and native-Git conformance checks"],
+  :category :creative,
+  :tags #{:typescript :git :open-knowledge-creative :educational :web},
+  :slug "git-recipe-book",
+  :article-post-ids [],
+  :name "Git Recipe Book",
+  :last-changed "2026-11-28T20:38:06Z",
+  :type :code,
+  :summary
+  "Interactive curriculum for learning Git by reasoning about repository state.",
+  :status :active,
+  :id "git-recipe-book",
+  :public? true,
+  :code
+  {:repo-url
+   "https://github.com/fkr-0/artifact-lab-pages/tree/main/git-recipe-book",
+   :loc nil,
+   :last-commit
+   {:hash "c3e704e98193b702b82bd1d20b8c6d7c3269cb2c",
+    :date "2026-11-28T20:38:06Z"}},
+  :stack ["TypeScript" "React" "isomorphic-git" "Vite"],
+  :released? false,
+  :links []}
+ {:description
+  "A VAPOR·ORCA-based music environment that synchronizes grid, cursor, BPM, transport, and mixer state while layering peer-to-peer orchestration and shared session behavior around the live sequencer.",
+  :features
+  ["Collaborative ORCA grid sessions"
+   "Peer-to-peer transport and orchestration"
+   "Shared tempo, transport, cursor, and mixer state"],
+  :category :app,
+  :tags #{:peerjs :music :collaboration-networking :artifact :audio},
+  :slug "peernet-orca",
+  :article-post-ids [],
+  :name "Peernet ORCA",
+  :last-changed "2026-11-28T20:38:06Z",
+  :type :code,
+  :summary
+  "Collaborative browser music environment with a peer-to-peer orchestration plane.",
+  :status :experimental,
+  :id "peernet-orca",
+  :public? true,
+  :code
+  {:repo-url
+   "https://github.com/fkr-0/artifact-lab-pages/tree/main/peernet-orca",
+   :loc nil,
+   :last-commit
+   {:hash "c3e704e98193b702b82bd1d20b8c6d7c3269cb2c",
+    :date "2026-11-28T20:38:06Z"}},
+  :stack ["TypeScript" "PeerJS/Peernet" "WebAudio" "ORCA"],
+  :released? false,
+  :links []}
+ {:description
+  "A maintained family of an evidence-backed master guide, eleven graph-linked standalone books, reusable templates, figures, route references, and deterministic HTML/PDF/DOCX/LaTeX build and validation tooling.",
+  :features
+  ["Eleven standalone colour-book guide families"
+   "Multi-format reproducible publishing pipeline"
+   "Source, accessibility, layout, route, and release validation"],
+  :category :creative,
+  :tags
+  #{:accessibility
+    :publishing
+    :open-knowledge-creative
+    :documentation},
+  :slug "bathroom-emergency-guide",
+  :article-post-ids [],
+  :name "Bathroom Emergency Guide",
+  :last-changed "2026-08-14T21:09:56Z",
+  :type :code,
+  :summary
+  "Sourced, rebuildable, print-first field-guide system for bathroom-sized emergencies.",
+  :status :active,
+  :id "bathroom-emergency-guide",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/bathroom-emergency",
+   :loc nil,
+   :last-commit
+   {:hash "6d3ae5eba0f691059ef0db53287b1d9539486fd8",
+    :date "2026-08-14T21:09:56Z"}},
+  :stack ["Python" "Pandoc" "HTML/CSS" "Playwright"],
+  :released? false,
+  :links []}
+ {:description
+  "A sprite-heavy browser game that turns philosophical figures into distinct fighters, with ongoing work on authored character art, animation alignment, combat presentation, and deterministic asset validation.",
+  :features
+  ["Distinct philosopher fighter roster"
+   "Authored sprite and animation pipeline"
+   "Browser-native combat presentation"],
+  :category :game,
+  :tags #{:game :lab-experiments :artifact :web},
+  :slug "ethic-brawl",
+  :article-post-ids [],
+  :name "Ethic Brawl",
+  :last-changed "2026-12-23T16:24:19Z",
+  :release
+  {:version "1.7.4", :tag "v1.7.4", :released-at "2026-08-19"},
+  :type :code,
+  :summary
+  "Browser fighting-game experiment built around philosophers as stylized combatants.",
+  :status :experimental,
+  :id "ethic-brawl",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/ethic-brawl",
+   :loc nil,
+   :last-commit
+   {:hash "18a86d02ece3a9bd00eb4d814bac075ce308658f",
+    :date "2026-12-23T16:24:19Z"}},
+  :stack ["TypeScript" "Canvas/browser game runtime" "Sprite tooling"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "Play Ethic Brawl",
+    :url "https://fkr-0.github.io/ethic-brawl/"}
+   {:kind :release,
+    :label "v1.7.4 release",
+    :url "https://github.com/fkr-0/ethic-brawl/releases/tag/v1.7.4"}]}
+ {:description
+  "A compact web-game artifact focused on responsive running, obstacle flow, visual polish, and reusable sprite/asset workflows rather than a general-purpose game engine.",
+  :features
+  ["Arcade runner loop"
+   "Authored badger sprite assets"
+   "Browser-focused interaction and polish"],
+  :category :game,
+  :tags #{:game :lab-experiments :artifact :web},
+  :slug "badger-sprawl-runner",
+  :article-post-ids [],
+  :name "Badger Sprawl Runner",
+  :last-changed "2026-08-19T21:52:33Z",
+  :release
+  {:version "1.5.2", :tag "v1.5.2", :released-at "2026-08-19"},
+  :type :code,
+  :summary
+  "Fast browser runner experiment with a badger protagonist and authored sprite pipeline.",
+  :status :experimental,
+  :id "badger-sprawl-runner",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/badger-sprawl-runner",
+   :loc nil,
+   :last-commit
+   {:hash "e16e80bd7e08fe5c1478577a5928d23f19741a48",
+    :date "2026-08-19T21:52:33Z"}},
+  :stack ["TypeScript" "Browser game runtime" "Sprite tooling"],
+  :released? true,
+  :links
+  [{:kind :release,
+    :label "v1.5.2 release",
+    :url
+    "https://github.com/fkr-0/badger-sprawl-runner/releases/tag/v1.5.2"}]}
+ {:description
+  "A fixed-60-Hz arcade shooter with five authored stages, deterministic wave and boss scheduling, pooled sprite/VFX assets, procedural Web Audio, and versioned local score persistence that stays outside simulation and replay state.",
+  :features
+  ["Five-stage deterministic campaign"
+   "Multi-phase bosses and bounded projectile systems"
+   "Versioned local results with migration and corruption recovery"],
+  :category :game,
+  :tags #{:typescript :game :arcade :web},
+  :slug "hyperblast-shooter",
+  :article-post-ids [],
+  :name "Hyperblast Shooter",
+  :last-changed "2026-12-17T03:15:00+01:00",
+  :release
+  {:version "0.0.1", :tag "v0.0.1", :released-at "2026-08-27"},
+  :type :code,
+  :summary
+  "Deterministic five-stage browser shoot-em-up built with TypeScript and PixiJS.",
+  :status :active,
+  :id "hyperblast-shooter",
+  :public? true,
+  :code
+  {:loc 3066963,
+   :last-commit
+   {:hash "698e0cd91ece039ca824b4ec42437faff983d148",
+    :date "2026-12-17T03:15:00+01:00"}},
+  :stack ["TypeScript" "PixiJS 8" "@arcade/runtime" "Web Audio"],
+  :released? true,
+  :links []}
+ {:description
+  "The ClojureScript/Reagent site renderer for fkr.dev, backed by a deterministic prebuilt content snapshot and a small browser runtime for progressive client-side behavior.",
+  :features
+  ["Deterministic content prebuild"
+   "Static site rendering"
+   "Small progressive browser runtime"],
+  :category :infrastructure,
+  :tags #{:code-tooling :publishing :systems-automation :web},
+  :slug "fkr-dev-renderer",
+  :article-post-ids [],
+  :logo "/assets/favicon.ico",
+  :name "fkr.dev-renderer",
+  :last-changed "2026-12-16T05:43:02+01:00",
+  :release
+  {:version "0.1.1", :tag "v0.1.1", :released-at "2026-08-14"},
+  :type :code,
+  :featured? true,
+  :summary
+  "Static renderer, content pipeline, and browser runtime for fkr.dev.",
+  :status :active,
+  :id "fkr-dev-renderer",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/fkr.dev-renderer",
+   :loc 61137,
+   :last-commit
+   {:hash "ff2f6d5f17080ce7f0ccecb671b90ee6ade63af1",
+    :date "2026-12-16T05:43:02+01:00"}},
+  :stack ["ClojureScript" "Reagent" "Shadow CLJS" "Node.js"],
+  :released? true,
+  :links
+  [{:kind :landing, :label "fkr.dev", :url "https://fkr.dev"}
+   {:kind :docs,
+    :label "Docs",
+    :url
+    "https://github.com/fkr-0/fkr.dev-renderer/blob/main/README.md"}
+   {:kind :changelog,
+    :label "Changelog",
+    :url
+    "https://github.com/fkr-0/fkr.dev-renderer/blob/main/CHANGELOG.md"}]}
+ {:description
+  "A desktop interaction framework for previewing a selection while a modifier key remains held and committing the chosen action when that modifier is released.",
+  :features
+  ["Modifier-release commit model"
+   "Keyboard-driven popup interaction"
+   "Reusable desktop workflow primitives"],
+  :category :library,
+  :tags #{:code-tooling :educational :desktop :interfaces-desktop},
+  :slug "modrelease",
+  :article-post-ids [],
+  :name "modrelease",
+  :last-changed "2026-08-30",
+  :release
+  {:version "0.5.0", :tag "v0.5.0", :released-at "2026-08-30"},
+  :type :code,
+  :summary
+  "Rust framework for keyboard-driven popup workflows committed on modifier release.",
+  :status :active,
+  :id "modrelease-2",
+  :public? true,
+  :code
+  {:loc 50582,
+   :last-commit
+   {:hash "d23aaa4671e4b473b278754331925455cbd21fce",
+    :date "2026-12-23T02:14:15+01:00"}},
+  :stack ["Rust" "Desktop input" "Keyboard workflow"],
+  :released? true,
+  :links []}
+ {:description
+  "A Lisp-family compiler targeting Nim, with seed/self-host parity, module boundaries, interactive tooling, and an effect-contract layer that lowers source budgets and forbids into Nim's checker.",
+  :features
+  ["Self-hosting compiler path"
+   "Static effect budgets and forbidden-effect contracts"
+   "Separate-compilation and higher-order effect propagation"],
+  :category :tooling,
+  :tags #{:code-tooling :effects :compiler :languages},
+  :slug "nilmsp",
+  :article-post-ids
+  ["nilmsp-effects-without-io"
+   "nilmsp-effects-higher-order-callbacks"
+   "nilmsp-effects-module-boundaries"
+   "nilmsp-effects-authoritative-sources"
+   "nilmsp-effects-diagnostics"],
+  :name "NilMSP / NimLisp",
+  :last-changed "2026-11-17T07:16:19+01:00",
+  :type :code,
+  :featured? true,
+  :summary
+  "Self-hosting Lisp-to-Nim compiler and language toolchain with explicit callable effect contracts.",
+  :status :active,
+  :id "nilmsp",
+  :public? true,
+  :code
+  {:loc 246070,
+   :last-commit
+   {:hash "1134d28f1a19efa56fae7fbcf777a5be5e8c352b",
+    :date "2026-11-17T07:16:19+01:00"}},
+  :stack ["Nim" "Lisp" "Compiler tooling"],
+  :released? false,
+  :links []}
+ {:description
+  "A Python-centered infrastructure workspace for device identity, ADB/Fastboot inspection, reproducible deployment, recovery evidence, and legacy hardware bring-up including the ASUS SL101 native-Linux path.",
+  :features
+  ["Evidence-first Android fleet management"
+   "Recoverable deployment and device inspection"
+   "ASUS SL101 native Debian and upstream kernel bring-up"],
+  :category :infrastructure,
+  :tags #{:systems-automation :android :linux :infrastructure},
+  :slug "android-infra",
+  :article-post-ids
+  ["sl101-native-debian-keyboard" "sl101-ec-upstreaming"],
+  :name "Android Infrastructure",
+  :last-changed "2026-10-03T23:41:19+02:00",
+  :type :code,
+  :summary
+  "Fleet, recovery, deployment, and hardware bring-up workspace for Android and legacy mobile devices.",
+  :status :active,
+  :id "android-infra",
+  :public? true,
+  :code
+  {:loc 20702,
+   :last-commit
+   {:hash "8b994f15999e4b06f0d709b0ef0f31729475ccd9",
+    :date "2026-10-03T23:41:19+02:00"}},
+  :stack ["Python" "ADB/Fastboot" "Linux / Android"],
+  :released? false,
+  :links []}
+ {:description
+  "A multi-runtime music laboratory joining Sample Lib's durable library authority, Overtone/SuperCollider production, bounded AI/provider analysis, native desktop integration, and downstream DJ workflows.",
+  :features
+  ["Sample Lib identity and provenance authority"
+   "Overtone/SuperCollider sequencing and render authority"
+   "ACE, Demucs, Basic Pitch and Essentia provider fabric"],
+  :category :app,
+  :tags #{:music :code-tooling :ai :audio},
+  :slug "sample-lab",
+  :article-post-ids
+  ["sample-lab-infrastructure"
+   "sample-lab-control-plane-and-authorities"
+   "sample-lab-overtone-studio-bridge"
+   "sample-lab-vst-instrument-backend"
+   "sample-lab-ai-ace-quality-gate"
+   "sample-lab-demucs-provider-fabric"
+   "sample-lab-music-library-provenance"
+   "sample-lab-tauri-desktop-shell"
+   "sample-lab-android-dj-tools"
+   "sample-lab-end-to-end-track-journey"],
+  :name "Sample Lab",
+  :last-changed "2026-12-25T20:28:52+01:00",
+  :type :code,
+  :featured? true,
+  :summary
+  "Local audio collection, production, provenance, and AI-assisted analysis system.",
+  :status :active,
+  :id "sample-lab",
+  :public? true,
+  :code
+  {:loc 3102002,
+   :last-commit
+   {:hash "584f28374d89da974c0df6f570fa055202b08840",
+    :date "2026-12-25T20:28:52+01:00"}},
+  :stack
+  ["Python / FastAPI" "Clojure / Overtone" "Rust / Tauri" "React"],
+  :released? false,
+  :links []}
+ {:description
+  "A non-root infrastructure service that generates deterministic dnsmasq records, obtains apex and wildcard certificates through ACME DNS-01, atomically deploys explicit certificate artifacts, and exposes diagnostics, backups, configuration, and controlled actions through a Textual TUI and CLI.",
+  :features
+  ["Deterministic internal DNS generation"
+   "DNS-01 certificate issuance and atomic deployment"
+   "Operator TUI, diagnostics, backups, and rollback-aware updates"],
+  :category :infrastructure,
+  :tags #{:code-tooling :infrastructure},
+  :slug "certify-internal-services",
+  :article-post-ids [],
+  :name "certify-internal-services",
+  :last-changed "2026-11-22T01:30:50+01:00",
+  :release
+  {:version "0.6.2", :tag "v0.6.2", :released-at "2026-08-02"},
+  :type :code,
+  :summary
+  "Internal DNS, ACME certificate deployment, and operator tooling in one supervised service.",
+  :status :active,
+  :id "certify-internal-services",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/certify-internal-services",
+   :loc 15086,
+   :last-commit
+   {:hash "20c04c51558e15d7d5ec7043106340c82cbf67a3",
+    :date "2026-11-22T01:30:50+01:00"}},
+  :stack ["Python 3.13" "Textual" "dnsmasq" "acme.sh" "Docker"],
+  :released? true,
+  :links []}
+ {:description
+  "A Python-packaged Caddy deployment tool that validates service topology, manages DNS-provider plugins and credentials, generates Caddy/dnsmasq configuration, supports pinned Caddy versions and rebuilds, and exposes both terminal and self-contained web status views.",
+  :features
+  ["Validated reverse-proxy topology"
+   "DNS-provider plugin and certificate automation"
+   "Terminal and generated web status interfaces"],
+  :category :infrastructure,
+  :tags #{:code-tooling :infrastructure},
+  :slug "certify-reverse",
+  :article-post-ids [],
+  :name "certify-reverse",
+  :last-changed "2026-11-22T04:33:58+01:00",
+  :release
+  {:version "0.5.5", :tag "v0.5.5", :released-at "2026-07-18"},
+  :type :code,
+  :summary
+  "Caddy reverse-proxy bootstrapper with DNS-01 automation and generated operational status surfaces.",
+  :status :active,
+  :id "certify-reverse",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/certify-reverse",
+   :loc 14865,
+   :last-commit
+   {:hash "f9ae635dd6797ef1b575b8c6e0700f1a0f818d1f",
+    :date "2026-11-22T04:33:58+01:00"}},
+  :stack ["Python" "Caddy" "Docker" "DNS-01"],
+  :released? true,
+  :links []}
+ {:description
+  "An Emacs Lisp toolkit that turns small palettes into semantic colors, contrast-safe editor faces, Doom and Spacemacs themes, Evil cursor styles, theme audits, and palette inspection workflows while keeping the dependency-light core batch-safe.",
+  :features
+  ["Semantic palette and theme generation"
+   "WCAG contrast calculation and deterministic repair"
+   "Doom, Spacemacs, Evil, audit, and Transient integrations"],
+  :category :library,
+  :tags
+  #{:accessibility :code-tooling :themes :emacs :emacs-languages},
+  :slug "ewal",
+  :article-post-ids [],
+  :name "Ewal",
+  :last-changed "2026-08-04T15:00:48+02:00",
+  :release
+  {:version "0.3.3", :tag "v0.3.3", :released-at "2026-08-04"},
+  :type :code,
+  :summary
+  "Pywal-compatible, terminal-aware color and theme toolkit for Emacs.",
+  :status :active,
+  :id "ewal",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/ewal",
+   :loc 9953,
+   :last-commit
+   {:hash "51dcb7069101edb8efd1c53c4f8db5309ca61cd8",
+    :date "2026-08-04T15:00:48+02:00"}},
+  :stack ["Emacs Lisp" "Emacs" "pywal-compatible palettes"],
+  :released? true,
+  :links []}
+ {:description
+  "An experimental Docker Compose deployment that preserves a Tor v3 onion identity, exposes Soft Serve over authenticated SSH, validates a versioned configuration, supports encrypted backup/restore and state reconciliation, and provides qualified autoboot recovery without silently rebuilding images.",
+  :features
+  ["Persisted onion service identity"
+   "Autoboot and recovery qualification"
+   "SSH-over-onion service exposure"],
+  :category :infrastructure,
+  :tags #{:code-tooling :tor :infrastructure},
+  :slug "hidden-git",
+  :article-post-ids [],
+  :name "HiddenGit",
+  :last-changed "2026-10-23T04:01:05+02:00",
+  :release
+  {:version "0.1.3", :tag "v0.1.3", :released-at "2026-08-27"},
+  :type :code,
+  :summary
+  "Self-hosted Soft Serve Git forge published as an authenticated SSH-only Tor onion service.",
+  :status :experimental,
+  :id "hidden-git",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/hidden-git",
+   :loc 10070,
+   :last-commit
+   {:hash "e6f75d216b82fb8ea2215034d62ffa77ecf9d62d",
+    :date "2026-10-23T04:01:05+02:00"}},
+  :stack ["Shell" "Docker Compose" "Tor" "Soft Serve"],
+  :released? true,
+  :links
+  [{:kind :docs,
+    :label "hiddengit.fkr.dev",
+    :url "https://hiddengit.fkr.dev"}]}
+ {:description
+  "A backend-free Reveal.js plugin that puts viewers into a shared PeerJS lobby with public/private chat, synchronized slide controls, live polls, collaborative presentation controls, and optional multiplayer mini-games.",
+  :features
+  ["Auto-discovered collaboration lobbies"
+   "Chat, polls, follow/jump presentation controls"
+   "Keyboard/touch accessibility and optional mini-games"],
+  :category :library,
+  :tags
+  #{:peerjs :code-tooling :multimedia :collaboration-networking :web},
+  :slug "reveal-peerjs-plugin",
+  :article-post-ids [],
+  :name "RevealPeerJS",
+  :last-changed "2026-12-02T08:44:18+01:00",
+  :release
+  {:version "1.4.0", :tag "v1.4.0", :released-at "2026-07-18"},
+  :type :code,
+  :summary
+  "Real-time peer collaboration plugin for Reveal.js presentations.",
+  :status :active,
+  :id "reveal-peerjs-plugin",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/reveal-peerjs-plugin",
+   :loc 16681,
+   :last-commit
+   {:hash "b6ba16a660cb0521513b73fa24ddea8b1a85e27f",
+    :date "2026-12-02T08:44:18+01:00"}},
+  :stack ["TypeScript" "Reveal.js" "PeerJS"],
+  :released? true,
+  :links
+  [{:kind :landing,
+    :label "reveal-peerjs.fkr.dev",
+    :url "https://reveal-peerjs.fkr.dev/"}]}
+ {:description
+  "A Python MCP server and GIMP plug-in bridge exposing typed image, layer, selection, path, drawing, transform, color, filter, inspection, PDB, history, and reusable-flow workflows over validated requests and length-prefixed persistent communication.",
+  :features
+  ["186 typed MCP tools in the current local registry"
+   "Validated persistent GIMP bridge with reconnection"
+   "Visual verification, undo groups, PDB discovery, and repeatable flows"],
+  :category :service,
+  :tags #{:code-tooling :gimp :automation :mcp},
+  :slug "gimp-mcp",
+  :article-post-ids [],
+  :name "GIMP MCP Pro",
+  :last-changed "2026-12-15T22:49:33+01:00",
+  :release {:version "0.3.0", :tag "0.3.0", :released-at "2026-07-17"},
+  :type :code,
+  :summary
+  "Production-grade Model Context Protocol server for structured GIMP automation.",
+  :status :active,
+  :id "gimp-mcp",
+  :public? true,
+  :code
+  {:repo-url "https://github.com/fkr-0/gimp-mcp",
+   :loc 60502,
+   :last-commit
+   {:hash "efa135eaf3274981d4ce7f36801dc2a9433cb933",
+    :date "2026-12-15T22:49:33+01:00"}},
+  :stack ["Python" "Pydantic" "GIMP/PyGObject" "MCP"],
+  :released? true,
+  :links []}]

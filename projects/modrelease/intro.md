@@ -1,0 +1,1 @@
+A keyboard interaction experiment and framework built around previewing a choice while a modifier is held, then committing it on modifier release.

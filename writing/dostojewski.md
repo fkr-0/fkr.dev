@@ -1,0 +1,1 @@
+Stellen wir uns vor, eine Überweisung genügte, um Dostojewski im September 1865 aus seiner Geldnot zu helfen. Und wir wüssten, dass er dann »Schuld und Sühne« nie schreiben würde. Würden wir das Geld trotzdem überweisen?
