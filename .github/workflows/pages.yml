@@ -38,6 +38,8 @@ jobs:
           version: 10.28.0
       - run: sudo apt-get update && sudo apt-get install -y clojure imagemagick
       - working-directory: renderer
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: |
           pnpm install --frozen-lockfile
           bash scripts/pages.sh ../site
