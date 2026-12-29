@@ -1,5 +1,7 @@
 # nilmsp Release Assembly
 
+**40C3 preview, 29 December 2026.** [Read the article](https://fkr.dev/blog/nilmsp-at-40c3/) or [open the manual (PDF)](https://fkr.dev/assets/writing/nilmsp-40c3.pdf) or open the [handbook, draft specification and test record](https://github.com/fkr-0/fkr.dev/tree/main/docs/nilmsp). Stage 3 ran, but the clean example suite failed. No binary release is available here. Paths below describe the source tree.
+
 **Current target: 0.2.1 (release candidate; qualification pending).** References to the 0.1.x-era tests and scripts are historical or compatibility names, not the current release version.
 
 `release/` contains the canonical, copy-based release layout extracted from the nilmsp monorepo. This is the source of truth for all published packages.
