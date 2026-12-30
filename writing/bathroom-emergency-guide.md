@@ -1,0 +1,1 @@
+»Alles in Ordnung da drin?« Manchmal ist das schon die erste schwierige Frage. Was sage ich durch die Tür, wenn ich selbst noch nicht weiß, was los ist? Elf farbige Hefte helfen, sich bei Schmerzen, Panik oder einem Stromausfall zu orientieren, den nächsten Schritt zu finden und andere um Hilfe zu bitten.

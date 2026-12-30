@@ -11,4 +11,10 @@
    :details "PDF · 30 Seiten · 2,5 MB"}
   {:id "bewusstsein", :emphasis "Selbstzuschreibung",
    :title "Bewusstsein als semantische Selbstzuschreibung",
-   :meta "Philosophischer Essay · Arbeitsfassung"}]}
+   :meta "Philosophischer Essay · Arbeitsfassung"}
+  {:id "bathroom-emergency-guide", :emphasis "Emergency Guide",
+   :title "Bathroom Emergency Guide",
+   :meta "Handbuch · 14. August 2026",
+   :url "https://be.fkr.dev/guide/",
+   :label "Handbuch lesen",
+   :details "Englisch · Online-Ausgabe"}]}
